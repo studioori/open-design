@@ -1,0 +1,19 @@
+{
+  "candidateId": "436bc677-5e86-4301-a5b8-316fc5bc447a",
+  "projectId": "ds-wanted-design-system",
+  "runId": "0ce54557-fc93-4d8e-9e39-26a01ef30caa",
+  "conversationId": "70e0a6d6-0de8-436f-9cdd-0f4dd661bd94",
+  "provenance": {
+    "summary": "Detected from context/source-context.md after a successful run.",
+    "detectedAt": 1782354663604
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 8329,
+      "copied": true
+    }
+  ]
+}
