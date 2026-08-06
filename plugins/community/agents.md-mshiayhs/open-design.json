@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "agents.md-mshiayhs",
+  "title": "AGENTS.md",
+  "version": "0.1.0",
+  "description": "이 파일은 AI 에이전트가 MeetNote 프로젝트를 이해하고 작업하는 데 필요한 정보를 제공합니다.",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
