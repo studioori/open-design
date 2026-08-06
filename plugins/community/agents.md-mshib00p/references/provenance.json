@@ -1,0 +1,19 @@
+{
+  "candidateId": "dcc3a3b8-6fc0-4311-a205-ee755efff104",
+  "projectId": "54c83f54-b6af-4165-924b-cfbe0050aebc",
+  "runId": "d19a15d0-9ded-48b9-922d-aa8b073b24dc",
+  "conversationId": "b79ae581-d8d5-4c31-a2d4-b1fbd05e3119",
+  "provenance": {
+    "summary": "Detected from AGENTS.md after a successful run.",
+    "detectedAt": 1786020032835
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "AGENTS.md",
+      "label": "AGENTS.md",
+      "size": 6391,
+      "copied": true
+    }
+  ]
+}
